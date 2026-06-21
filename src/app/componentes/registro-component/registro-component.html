@@ -1,0 +1,50 @@
+<div class="auth-container">
+  <mat-card class="auth-card">
+    <mat-card-title>Crear Cuenta</mat-card-title>
+    <mat-card-subtitle>Regístrate como paciente</mat-card-subtitle>
+
+    <mat-form-field appearance="outline" class="campo">
+      <mat-label>Email</mat-label>
+      <input matInput type="email" [(ngModel)]="registro.email" name="email">
+    </mat-form-field>
+
+    <mat-form-field appearance="outline" class="campo">
+      <mat-label>Contraseña</mat-label>
+      <input matInput type="password" [(ngModel)]="registro.password" name="password">
+    </mat-form-field>
+
+    <mat-form-field appearance="outline" class="campo">
+      <mat-label>Nombres</mat-label>
+      <input matInput [(ngModel)]="registro.nombres" name="nombres">
+    </mat-form-field>
+
+    <mat-form-field appearance="outline" class="campo">
+      <mat-label>Apellidos</mat-label>
+      <input matInput [(ngModel)]="registro.apellidos" name="apellidos">
+    </mat-form-field>
+
+    <mat-form-field appearance="outline" class="campo">
+      <mat-label>DNI</mat-label>
+      <input matInput [(ngModel)]="registro.dni" name="dni">
+    </mat-form-field>
+
+    <mat-form-field appearance="outline" class="campo">
+      <mat-label>Teléfono</mat-label>
+      <input matInput [(ngModel)]="registro.telefono" name="telefono">
+    </mat-form-field>
+
+    <mat-form-field appearance="outline" class="campo">
+      <mat-label>Fecha de Nacimiento</mat-label>
+      <input matInput type="date" [(ngModel)]="registro.fechaNacimiento" name="fechaNacimiento">
+    </mat-form-field>
+
+    <button mat-raised-button color="primary" class="btn-full" (click)="registrar()">
+      Registrarse
+    </button>
+
+    <p class="link-login">
+      ¿Ya tienes cuenta?
+      <a (click)="irALogin()">Inicia sesión aquí</a>
+    </p>
+  </mat-card>
+</div>

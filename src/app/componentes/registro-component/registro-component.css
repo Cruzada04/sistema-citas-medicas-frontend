@@ -1,0 +1,52 @@
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0d47a1 0%, #1976d2 100%);
+  padding: 20px;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 32px !important;
+  border-radius: 16px !important;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.2) !important;
+}
+
+mat-card-title {
+  color: #0d47a1;
+  font-size: 1.6rem !important;
+  font-weight: 600 !important;
+}
+
+mat-card-subtitle {
+  margin-bottom: 20px !important;
+  color: #666;
+}
+
+.campo {
+  width: 100%;
+}
+
+.btn-full {
+  width: 100%;
+  padding: 8px !important;
+  border-radius: 24px !important;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+.link-login {
+  text-align: center;
+  margin-top: 16px;
+  color: #666;
+}
+
+.link-login a {
+  color: #1976d2;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: underline;
+}
